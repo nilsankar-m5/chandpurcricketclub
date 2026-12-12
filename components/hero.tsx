@@ -13,6 +13,9 @@ export function Hero() {
           <h1 className="font-heading text-5xl font-extrabold leading-none tracking-tight text-balance md:text-7xl">
             Chandpur Cricket Club
           </h1>
+          <p className="font-heading text-xl font-semibold text-secondary text-balance md:text-2xl">
+            {'Annual Tennis-Ball Cricket League · Sonai Chandpur'}
+          </p>
           <p className="max-w-md text-lg leading-relaxed text-pretty opacity-90">
             A local community cricket club bringing our town together through tennis-ball cricket, with
             an annual IPL-style tournament every January to March.
