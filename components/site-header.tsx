@@ -16,7 +16,7 @@ export function SiteHeader() {
           >
             CCC
           </span>
-          <span className="hidden sm:inline">Chandpur Cricket Club</span>
+         <span className="text-sm sm:text-lg whitespace-nowrap">Chandpur Cricket Club</span>
         </a>
         <nav aria-label="Main">
           <ul className="flex items-center gap-1 text-sm font-medium">
