@@ -1,4 +1,4 @@
-import { MapPin, Users, UserPlus } from 'lucide-react'
+import { Clock, MapPin, Users, UserPlus } from 'lucide-react'
 
 export function WhereAndJoin() {
   return (
@@ -8,7 +8,9 @@ export function WhereAndJoin() {
           <MapPin className="size-6" aria-hidden="true" />
         </span>
         <h2 className="font-heading text-3xl font-bold tracking-tight">Where we meet</h2>
-        <p className="font-heading text-2xl font-bold text-primary">Chandpur Bazar</p>
+        <p className="font-heading text-2xl font-bold text-primary text-balance">
+            Sonai Chandpur, Near Kamaleswari High School Chandpur
+          </p>
         <p className="leading-relaxed text-muted-foreground">
           Our matches, practice and the annual tournament all happen at Chandpur Bazar.
         </p>
@@ -34,6 +36,10 @@ export function WhereAndJoin() {
             <p className="text-sm leading-relaxed text-muted-foreground">Come on your own and get involved in the game.</p>
           </li>
         </ul>
+        <p className="flex w-fit items-center gap-2 rounded-full bg-secondary px-3 py-1 text-sm font-medium text-secondary-foreground">
+          <Clock className="size-4 text-primary" aria-hidden="true" />
+          Online registration link coming soon.
+        </p>
         <p className="w-fit rounded-full bg-accent px-4 py-2 text-sm font-semibold text-accent-foreground">
           See you at Chandpur Bazar on match day
         </p>
