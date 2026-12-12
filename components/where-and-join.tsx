@@ -8,7 +8,9 @@ export function WhereAndJoin() {
           <MapPin className="size-6" aria-hidden="true" />
         </span>
         <h2 className="font-heading text-3xl font-bold tracking-tight">Where we meet</h2>
-        <p className="font-heading text-2xl font-bold text-primary">Chandpur Bazar</p>
+        <p className="font-heading text-2xl font-bold text-primary text-balance">
+            Sonai Chandpur, Near Kamaleswari High School Chandpur
+          </p>
         <p className="leading-relaxed text-muted-foreground">
           Our matches, practice and the annual tournament all happen at Chandpur Bazar.
         </p>
